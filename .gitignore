@@ -1,15 +1,31 @@
-# Virtual Environment
-.venv/
-
-# Python cache
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+*.log
 
-# Environment variables
+# Virtual environments
+.venv/
+venv/
+
+# Secrets / config
 .env
+.env.*
+keys/
+config/snowflake_config.py
 
-# VS Code settings
+# Local data / storage
+minio_data/
+postgres_db_data/
+data/raw/
+
+# Airflow local artifacts
+airflow/logs/
+airflow/airflow.db
+
+# Editor / OS files
 .vscode/
-
-# macOS files
+.idea/
 .DS_Store
+Thumbs.db
